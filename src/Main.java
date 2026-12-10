@@ -7,6 +7,7 @@ public class Main {
         // Napišite Java program koji na ekranu ispisuje pravokutnik sastavljen od zvjezdica (*) dimenzija 4 retka i 7 stupaca.
 
         Scanner sc = new Scanner(System.in);
+
         System.out.println("Unesi broj redaka:");
         int red = sc.nextInt();
 
