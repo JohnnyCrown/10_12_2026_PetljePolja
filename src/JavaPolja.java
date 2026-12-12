@@ -1,4 +1,5 @@
 import java.util.Arrays;
+import java.util.Scanner;
 
 public class JavaPolja {
     public static void main(String[] args) {
@@ -62,5 +63,32 @@ public class JavaPolja {
         for (int i : poljeCijelihBrojeva) {
             System.out.println(i);
         }
+
+        // DZ Napišite program koji traži unos 7 vrijednosti godina, pohraniti vrijednosti u polje i nakon toga ispisuje jesu li te godine prijestupne ili ne.
+        // Godina je prijestupna ako je djeljiva sa 4, nije djeljiva sa 100, osim ako je djeljiva sa 400.
+
+        System.out.println();
+        System.out.println("***DZ***");
+        System.out.println();
+
+        Scanner sc = new Scanner(System.in);
+        int brojUnosaGodina = 7;
+        int[] uneseneGodine = new int[brojUnosaGodina];
+
+        for (int i = 0; i < brojUnosaGodina; i++) {
+            System.out.println("Unesite godinu:");
+            uneseneGodine[i] = (Integer.parseInt(sc.next()));
+        }
+
+        for (Integer godina : uneseneGodine) {
+            if (jelPrijestupna(godina)) {
+                System.out.println("Prijestupna godina: " + godina);
+            }
+        }
     }
+
+    private static Boolean jelPrijestupna(int godina) {
+        return  ((godina % 4 == 0 && godina % 100 != 0) || (godina % 400 == 0));
+    }
+
 }
