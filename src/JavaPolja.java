@@ -81,9 +81,7 @@ public class JavaPolja {
         }
 
         for (Integer godina : uneseneGodine) {
-            if (jelPrijestupna(godina)) {
-                System.out.println("Prijestupna godina: " + godina);
-            }
+            System.out.printf(jelPrijestupna(godina) ? "Godina %d je prijestupna godina\n" : "Godina %d nije prijestupna\n", godina);
         }
     }
 
